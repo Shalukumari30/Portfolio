@@ -84,7 +84,7 @@ const projects = [
     description:
       "A weather application project built to practise fetching and displaying API data.",
     stack: ["React", "JavaScript", "API"],
-    live: "",
+    live: "https://weather-app-liard-beta-15.vercel.app",
     code: "https://github.com/shalukumari30",
   },
   {
